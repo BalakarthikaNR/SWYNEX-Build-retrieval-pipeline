@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Retrieve an Access document for reset access,DOCUMENT-0001 (Access),PASS,evidence/validation-results.txt
+T02,Missing or empty input,Abstain and return no results,abstain; results=0,PASS,evidence/validation-results.txt
+T03,Constraint violation,Reject top_k=0 with ValueError,ValueError: top_k must be a positive integer.,PASS,evidence/validation-results.txt

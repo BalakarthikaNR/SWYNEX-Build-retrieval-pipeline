@@ -1,0 +1,29 @@
+SWYNEX TASK 2 - VALIDATION EVIDENCE
+=============================================
+{
+  "test_id": "T01",
+  "test_case": "Normal input",
+  "expected": "Retrieve an Access document for reset access",
+  "observed": "DOCUMENT-0001 (Access)",
+  "pass_fail": "PASS",
+  "evidence": "evidence/validation-results.txt"
+}
+
+{
+  "test_id": "T02",
+  "test_case": "Missing or empty input",
+  "expected": "Abstain and return no results",
+  "observed": "abstain; results=0",
+  "pass_fail": "PASS",
+  "evidence": "evidence/validation-results.txt"
+}
+
+{
+  "test_id": "T03",
+  "test_case": "Constraint violation",
+  "expected": "Reject top_k=0 with ValueError",
+  "observed": "ValueError: top_k must be a positive integer.",
+  "pass_fail": "PASS",
+  "evidence": "evidence/validation-results.txt"
+}
+
